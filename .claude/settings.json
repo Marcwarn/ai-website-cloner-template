@@ -1,0 +1,8 @@
+{
+  "enabledPlugins": [
+    {
+      "id": "frontend-design@claude-plugins-official",
+      "scope": "project"
+    }
+  ]
+}
